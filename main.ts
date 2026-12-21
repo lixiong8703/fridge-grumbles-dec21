@@ -1,5 +1,10 @@
-// The Same Three Pickles — one line, at most 139 characters. R4 revised after independent R3 review.
+// The Same Three Pickles — one line, at most 139 characters.
 // Champion of a 16-candidate tournament (see REQ.md / CANDIDATES.md).
+// R3 independent review kept it: the fridge counts its own stock (the
+// same three pickles) and the punchline inverts the blame — he forgot
+// the groceries, yet closes the door like the fridge failed him.
+// First person appliance voice at 2 AM, avoiding snack/diet stock gags.
+// Cold, put upon, and keeping receipts in pickle form.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const line =
